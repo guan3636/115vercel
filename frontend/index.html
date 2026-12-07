@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 新品展示平台</title>
+  <meta name="description" content="Aero 商務硬體產品展示平台，瀏覽輸入裝置、簡報配件、儲存裝置、音訊裝置與商務筆電規格並建立詢價清單。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Hedvig+Letters+Serif:opsz@12..24&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/showcase.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="/index.html" class="brand-mark" aria-label="Aero 新品展示平台首頁">
+          <span class="brand-word">Aero</span>
+          <span class="brand-sub">商務硬體型錄</span>
+        </a>
+        <nav class="nav-bar" aria-label="主要導覽">
+          <a href="/index.html" class="active">產品展示</a>
+          <a href="/inquiry.html">客戶詢價</a>
+          <a href="/admin.html">後台管理</a>
+        </nav>
+      </div>
+      <div id="user-panel" class="user-panel"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="studio-proof">
+      <section class="container hero-stage" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">Aero 商務硬體目錄</h1>
+            <div class="hero-rule" aria-hidden="true"></div>
+            <p class="lead">五款專為會議與行動辦公打造的標準配備，即時依分類與規格篩選並加入詢價清單。</p>
+            <div class="hero-actions">
+              <a href="#catalog" class="btn btn--primary">瀏覽全系列產品</a>
+              <a href="/inquiry.html" class="btn btn--quiet">前往線上詢價</a>
+              <a href="#draft-section" class="hero-draft-link">暫存清單 (<span id="draft-count-badge" class="num">0</span>)</a>
+            </div>
+          </div>
+
+          <div class="proof-sheet crop-frame" aria-label="重點硬體實拍預覽">
+            <div class="proof-sheet-head">
+              <span class="proof-sheet-title">精選實機圖樣</span>
+              <span class="proof-sheet-meta num">P101 / P102 / P201</span>
+            </div>
+            <div class="proof-collage">
+              <a href="#catalog" class="proof-tile proof-tile--lead" data-quick-category="輸入裝置">
+                <img src="/assets/images/aero-mouse.webp" width="480" height="320" alt="Aero 靜音無線滑鼠" fetchpriority="high" />
+                <div class="proof-caption">
+                  <span class="proof-caption-name">Aero 靜音無線滑鼠</span>
+                  <span class="proof-caption-price num">NT$ 890</span>
+                </div>
+              </a>
+              <div class="proof-stack">
+                <a href="#catalog" class="proof-tile proof-tile--sub" data-quick-category="簡報配件">
+                  <img src="/assets/images/aero-presenter.webp" width="480" height="320" alt="多功能雷射簡報筆" fetchpriority="high" />
+                  <div class="proof-caption">
+                    <span class="proof-caption-name">多功能雷射簡報筆</span>
+                    <span class="proof-caption-price num">NT$ 1,290</span>
+                  </div>
+                </a>
+                <a href="#catalog" class="proof-tile proof-tile--sub" data-quick-category="儲存裝置">
+                  <img src="/assets/images/aero-usb.webp" width="480" height="320" alt="Aero 高速隨身碟 128GB" fetchpriority="high" />
+                  <div class="proof-caption">
+                    <span class="proof-caption-name">Aero 高速隨身碟 128GB</span>
+                    <span class="proof-caption-price num">NT$ 690</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="catalog" class="container catalog-section" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div>
+          <h2 id="catalog-title">Aero 新品規格與篩選</h2>
+        </div>
+        <div class="section-head-note">
+          <p class="section-lead">依分類與關鍵字篩選規格，即時加入暫存或詢價。</p>
+          <span id="catalog-status" class="catalog-status num" role="status">載入產品目錄中</span>
+        </div>
+      </div>
+
+      <div class="filter-toolbar">
+        <div id="category-tabs" class="category-tabs" role="group" aria-label="快速分類切換">
+          <button type="button" class="category-tab" data-category="全部" aria-pressed="true">全部</button>
+          <button type="button" class="category-tab" data-category="輸入裝置" aria-pressed="false">輸入裝置</button>
+          <button type="button" class="category-tab" data-category="簡報配件" aria-pressed="false">簡報配件</button>
+          <button type="button" class="category-tab" data-category="儲存裝置" aria-pressed="false">儲存裝置</button>
+          <button type="button" class="category-tab" data-category="音訊裝置" aria-pressed="false">音訊裝置</button>
+          <button type="button" class="category-tab" data-category="電腦主機" aria-pressed="false">電腦主機</button>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-field">
+            <label for="category-select">分類</label>
+            <select id="category-select">
+              <option value="全部">全部</option>
+              <option value="輸入裝置">輸入裝置</option>
+              <option value="簡報配件">簡報配件</option>
+              <option value="儲存裝置">儲存裝置</option>
+              <option value="音訊裝置">音訊裝置</option>
+              <option value="電腦主機">電腦主機</option>
+            </select>
+          </div>
+          <div class="filter-field filter-field--grow">
+            <label for="keyword-input">關鍵字</label>
+            <input type="text" id="keyword-input" placeholder="輸入產品名稱或規格..." />
+          </div>
+          <div class="filter-actions">
+            <button type="button" id="btn-search" class="btn btn--ink">篩選</button>
+            <button type="button" id="btn-reset-filter" class="btn btn--ghost" hidden>重設條件</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="product-grid" class="product-grid" data-count="0">載入中...</div>
+    </section>
+
+    <section id="specs-matrix" class="specs-band" aria-labelledby="specs-title">
+      <div class="container">
+        <div class="specs-head">
+          <h2 id="specs-title">全系列規格與定價一覽</h2>
+          <p class="section-lead">依目前篩選條件即時同步，方便採購人員對照編號與單價。</p>
+        </div>
+        <div class="table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>編號</th>
+                <th>產品名稱</th>
+                <th>分類</th>
+                <th>核心規格</th>
+                <th class="num">定價 (NT$)</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="specs-tbody">
+              <tr><td colspan="6">載入中...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="draft-section" class="container draft-section" aria-labelledby="draft-title">
+      <div class="draft-layout">
+        <div class="draft-summary">
+          <h2 id="draft-title">詢價暫存清單</h2>
+          <p class="section-lead">將欲採購的品項先收錄至此處，確認數量與預算後再前往填寫正式詢價單。</p>
+          <div class="draft-totals">
+            <div id="draft-subtotal" class="draft-subtotal num">NT$ 0</div>
+            <p class="draft-hint">暫存商品金額合計，正式報價另計固定物流處理費 NT$ 150。</p>
+          </div>
+        </div>
+
+        <div class="draft-sheet crop-frame">
+          <ul id="draft-list" class="draft-list">
+            <li class="muted">尚未加入任何產品</li>
+          </ul>
+          <div id="draft-actions" class="draft-footer-actions" hidden>
+            <a id="btn-proceed-inquiry" href="/inquiry.html" class="btn btn--ink">帶入詢價表單</a>
+            <button type="button" id="btn-clear-draft" class="btn btn--ghost">清空清單</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-wordmark">Aero</div>
+        <nav class="footer-links" aria-label="頁尾導覽">
+          <a href="/index.html">產品展示</a>
+          <a href="/inquiry.html">客戶詢價</a>
+          <a href="/admin.html">後台管理</a>
+        </nav>
+      </div>
+      <div class="footer-colophon">Aero 商務硬體產品展示與客戶詢價平台</div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
