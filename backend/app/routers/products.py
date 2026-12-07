@@ -1,7 +1,7 @@
 from typing import List, Optional
 from fastapi import APIRouter, HTTPException, Query
-from app.models import ProductOut, ProductUpdate
-from app.services import product_service
+from ..models import ProductOut, ProductUpdate
+from ..services import product_service
 
 router = APIRouter(prefix="/api/products", tags=["products"])
 

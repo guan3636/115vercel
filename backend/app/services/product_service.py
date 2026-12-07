@@ -1,5 +1,5 @@
 from typing import List, Optional
-from app.repositories import product_repo
+from ..repositories import product_repo
 
 
 def list_products(active_only: bool = False, category: Optional[str] = None, keyword: Optional[str] = None) -> List[dict]:

@@ -1,5 +1,5 @@
 from typing import List, Optional
-from app.repositories import inquiry_repo, product_repo
+from ..repositories import inquiry_repo, product_repo
 
 
 def list_inquiries() -> List[dict]:

@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException
-from app.models import LoginRequest, UserOut
-from app.repositories import user_repo
+from ..models import LoginRequest, UserOut
+from ..repositories import user_repo
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 

@@ -1,5 +1,5 @@
 from typing import Optional
-from app.db import USE_POSTGRES, MEMORY_STORE, get_db_connection
+from ..db import USE_POSTGRES, MEMORY_STORE, get_db_connection
 
 
 def find_user(username: str, password: str) -> Optional[dict]:

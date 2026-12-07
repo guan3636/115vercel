@@ -1,7 +1,7 @@
 from typing import List
 from fastapi import APIRouter, HTTPException
-from app.models import InquiryCreate, InquiryOut, InquiryReplyUpdate
-from app.services import inquiry_service
+from ..models import InquiryCreate, InquiryOut, InquiryReplyUpdate
+from ..services import inquiry_service
 
 router = APIRouter(prefix="/api/inquiries", tags=["inquiries"])
 
