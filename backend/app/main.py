@@ -5,8 +5,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
-from app.db import USE_POSTGRES, init_database
-from app.routers import auth, inquiries, products
+from .db import USE_POSTGRES, init_database
+from .routers import auth, inquiries, products
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 FRONTEND_DIR = ROOT_DIR / "frontend"
